@@ -1,0 +1,161 @@
+{
+  "_nasil": "Sitedeki kişisel metinlerin hepsi bu dosyada. Önce \"kisi\" bölümünü kendi bilgilerinle doldur ve kaydet: GitHub Actions bütün sayfalardaki adı, e-postayı ve bağlantıları senin bilgilerinle değiştirir (Kişiselleştir iş akışı). Her metin iki dilli: tr = Türkçe, en = İngilizce. Sadece tırnak içindeki yazıları değiştir.",
+  "kisi": {
+    "ad": "Deniz Örnek",
+    "ilk_ad": "Deniz",
+    "kisa": "deniz",
+    "github": "kullanici-adi",
+    "eposta": "ad@ornek.dev",
+    "linkedin": "https://www.linkedin.com/in/kullanici-adi",
+    "site": "kullanici-adi.github.io",
+    "sehir": "İstanbul",
+    "enlem": 41.0082,
+    "boylam": 28.9784
+  },
+  "profile": {
+    "role": {
+      "tr": "Yazılım Geliştirici",
+      "en": "Software Developer"
+    },
+    "team": {
+      "tr": "Ürün Ekibi",
+      "en": "Product Team"
+    },
+    "company": "Örnek Şirket",
+    "since": "2025-01",
+    "location": {
+      "tr": "İstanbul, Türkiye",
+      "en": "İstanbul, Türkiye"
+    }
+  },
+  "texts": {
+    "garage_hello_title": {
+      "tr": "Merhaba, ben Deniz.",
+      "en": "Hi, I’m Deniz."
+    },
+    "garage_hello_text": {
+      "tr": "Örnek Şirket’te yazılım geliştiriyorum. Bu garaj benim köşem: içeri gir, kurcala.",
+      "en": "I build software at Örnek Şirket. This garage is my corner: come in and poke around."
+    },
+    "about_title": {
+      "tr": "Merhaba, işim yazılım.",
+      "en": "Hi, I build software."
+    },
+    "about_text": {
+      "tr": "Kendini birkaç cümleyle anlat: ne yapıyorsun, neyi seviyorsun, şu an neyle uğraşıyorsun.",
+      "en": "Describe yourself in a few sentences: what you do, what you love, what you are working on now."
+    },
+    "logbook_intro": {
+      "tr": "Öğrendiklerimi kısa notlar olarak burada tutuyorum.",
+      "en": "Short notes on what I learn."
+    },
+    "cv_profile": {
+      "tr": "Kısa bir özgeçmiş özeti: alanın, deneyimin ve güçlü yanların.",
+      "en": "A short résumé summary: your field, experience and strengths."
+    },
+    "cv_updated": {
+      "tr": "güncelleme: 2026",
+      "en": "updated: 2026"
+    }
+  },
+  "experience": [
+    {
+      "company": "Örnek Şirket",
+      "role": {
+        "tr": "Yazılım Geliştirici",
+        "en": "Software Developer"
+      },
+      "team": {
+        "tr": "Ürün Ekibi",
+        "en": "Product Team"
+      },
+      "start": "2025-01",
+      "end": null,
+      "highlights": [
+        {
+          "tr": "Yaptığın işi bir cümleyle anlat.",
+          "en": "Describe your work in one sentence."
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": {
+        "tr": "Örnek Üniversitesi",
+        "en": "Example University"
+      },
+      "field": {
+        "tr": "Bilgisayar Mühendisliği",
+        "en": "Computer Engineering"
+      }
+    }
+  ],
+  "languages": [
+    {
+      "tr": "Türkçe — ana dil",
+      "en": "Turkish — native"
+    },
+    {
+      "tr": "İngilizce",
+      "en": "English"
+    }
+  ],
+  "toolbox": [
+    {
+      "id": "lang",
+      "drawer": {
+        "tr": "Diller",
+        "en": "Languages"
+      },
+      "tools": [
+        {
+          "name": "JavaScript",
+          "note": {
+            "tr": "Web için.",
+            "en": "For the web."
+          }
+        },
+        {
+          "name": "Python",
+          "note": {
+            "tr": "Betikler ve veri.",
+            "en": "Scripts and data."
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "drawer": {
+        "tr": "Veri",
+        "en": "Data"
+      },
+      "tools": [
+        {
+          "name": "PostgreSQL",
+          "note": {
+            "tr": "İlişkisel veri.",
+            "en": "Relational data."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "drawer": {
+        "tr": "Araçlar",
+        "en": "Tools"
+      },
+      "tools": [
+        {
+          "name": "Git",
+          "note": {
+            "tr": "Sürüm kontrolü.",
+            "en": "Version control."
+          }
+        }
+      ]
+    }
+  ]
+}

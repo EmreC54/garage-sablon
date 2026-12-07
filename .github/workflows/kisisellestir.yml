@@ -1,0 +1,33 @@
+# Kişiselleştir: icerik.json'daki "kisi" bölümünü değiştirince sayfalardaki ad, kullanıcı adı, e-posta, şehir
+# ve bağlantıları bütün dosyalarda senin bilgilerinle değiştirir, sonucu kaydeder (commit). Sonra Yayınla iş akışı siteyi yayınlar.
+name: Kişiselleştir
+
+on:
+  push:
+    branches: [main]
+    paths: [icerik.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  kisisellestir:
+    if: github.repository != 'EmreC54/garage-sablon'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Kimliği dosyalara uygula
+        run: node scripts/kisisellestir.mjs
+      - name: Değişiklik varsa kaydet
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "garage-bot"
+            git config user.email "garage-bot@users.noreply.github.com"
+            git add -A
+            git commit -m "Kişiselleştir: kimlik bilgileri güncellendi"
+            git push
+          fi

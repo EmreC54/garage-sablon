@@ -1,0 +1,63 @@
+{
+  "kisi": {
+    "ad": "Deniz Örnek",
+    "ilk_ad": "Deniz",
+    "kisa": "deniz",
+    "github": "kullanici-adi",
+    "eposta": "ad@ornek.dev",
+    "linkedin": "https://www.linkedin.com/in/kullanici-adi",
+    "site": "kullanici-adi.github.io",
+    "sehir": "İstanbul",
+    "enlem": 41.0082,
+    "boylam": 28.9784
+  },
+  "profile": {
+    "role": {
+      "tr": "Yazılım Geliştirici",
+      "en": "Software Developer"
+    },
+    "team": {
+      "tr": "Ürün Ekibi",
+      "en": "Product Team"
+    },
+    "company": "Örnek Şirket",
+    "since": "2025-01",
+    "location": {
+      "tr": "İstanbul, Türkiye",
+      "en": "İstanbul, Türkiye"
+    }
+  },
+  "education": [
+    {
+      "school": {
+        "tr": "Örnek Üniversitesi",
+        "en": "Example University"
+      },
+      "field": {
+        "tr": "Bilgisayar Mühendisliği",
+        "en": "Computer Engineering"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "company": "Örnek Şirket",
+      "role": {
+        "tr": "Yazılım Geliştirici",
+        "en": "Software Developer"
+      },
+      "team": {
+        "tr": "Ürün Ekibi",
+        "en": "Product Team"
+      },
+      "start": "2025-01",
+      "end": null,
+      "highlights": [
+        {
+          "tr": "Yaptığın işi bir cümleyle anlat.",
+          "en": "Describe your work in one sentence."
+        }
+      ]
+    }
+  ]
+}
