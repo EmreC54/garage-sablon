@@ -15,14 +15,9 @@ window.GARAGE = {
   // Atölye saatleri (tabeladaki "atölye açık / kapalı"). Gün: 1=Pzt … 7=Paz
   workshop: { days: [1, 2, 3, 4, 5], open: 9, close: 18 },
 
-  // Garaj tabelasındaki hava durumu (Open-Meteo; anahtar gerekmez, çerez yok).
-  // İstek ziyaretçinin tarayıcısından api.open-meteo.com'a gider; 30 dakika sekmede saklanır.
-  // İstemezsen enabled: false yap.
+  // Garaj tabelasındaki hava durumu (Open-Meteo; anahtar gerekmez). Saat saat tahmini yayın sırasında scripts/canli.mjs alır
+  // (→ /api/hava.json); ziyaretçinin tarayıcısı Open-Meteo'ya bağlanmaz. İstemezsen enabled: false yap.
   weather: { enabled: true, latitude: 41.0082, longitude: 28.9784 },
-
-  // Ziyaret sayacı (GoatCounter; çerezsiz, ücretsiz). goatcounter.com'da "kullanici-adi" kodlu hesap açınca çalışmaya başlar.
-  // Sadece yayındaki sitede sayar (yerelde değil). Kapatmak için goatcounter: '' yap.
-  analytics: { goatcounter: 'kullanici-adi' },
 
   // Gün döngüsü sınırları (İstanbul saatiyle)
   phases: { morning: 6, day: 10, evening: 17, night: 20 },
