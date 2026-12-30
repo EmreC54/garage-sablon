@@ -199,7 +199,7 @@
   };
 
   // ===================================================================== TELEMETRİ
-  // Tamamen bu sekmede kalır (sessionStorage); hiçbir sunucuya gönderilmez.
+  // Tamamen bu sekmede kalır (sessionStorage). Hiçbir sunucuya gönderilmez.
   // Metrikler Prometheus'un metin biçiminde dışa verilebilir; loglar Graylog benzeri yapılandırılmış kayıtlardır.
   const TKEY = 'garage-telemetry-v1';
   const BUCKETS = [0.005, 0.01, 0.025, 0.05, 0.1, 0.25, 0.5, 1, 2.5, 5, 10];
@@ -655,7 +655,7 @@
   document.addEventListener('click', (e) => {
     const b = e.target.closest && e.target.closest('[data-notrack]'); if (!b) return;
     if (G.store.get(NOTRACK)) G.store.set(NOTRACK, ''); else G.store.set(NOTRACK, '1');
-    notrackLabel(b);
+    document.querySelectorAll('[data-notrack]').forEach(notrackLabel);
   });
 
   // ===================================================================== ROTALAR, ZİYARETLER, ANLATIM
@@ -679,7 +679,7 @@
     const v = G.visited(); if (v.has(page)) return;
     v.add(page); store.setJson(VKEY, Array.from(v), true); emit('visited', page);
   };
-  // Öğren rotası: hangi dersleri okudun? { o: { ders: zaman }, son: ders }. Yalnız bu tarayıcıda durur, hiçbir yere gönderilmez.
+  // Öğren rotası: hangi dersleri okudun? { o: { ders: zaman }, son: ders }. Bu liste yalnız bu tarayıcıda durur.
   const OKUMA = 'garage-ders';
   G.okuma = () => { const v = store.json(OKUMA) || {}; return { o: v.o && typeof v.o === 'object' ? v.o : {}, son: v.son || null }; };
   G.okundu = function (id, evet) {
